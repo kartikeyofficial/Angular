@@ -5,10 +5,11 @@ import { Interpolation } from './interpolation/interpolation';
 import { Binding } from './binding/binding';
 import { PropertyBinding } from './property-binding/property-binding';
 import { Signals } from './signals/signals';
+import { Effect } from './effect/effect';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,Interpolation,Login,Binding,PropertyBinding,Signals],
+  imports: [RouterOutlet,Interpolation,Login,Binding,PropertyBinding,Signals,Effect],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
