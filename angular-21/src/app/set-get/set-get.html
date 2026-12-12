@@ -1,0 +1,5 @@
+<hr>
+<h1>Set & Get Value</h1>
+<p>Value: {{name()}}</p>
+<input type="text" [value]="name()" (input)="setValue($event.target.value)">
+<button (click)="resetValue()">Reset value</button>
