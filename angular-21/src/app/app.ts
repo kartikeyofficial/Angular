@@ -11,10 +11,11 @@ import { CounterApp } from './counter-app/counter-app';
 import { SetGet } from './set-get/set-get';
 import { ControlFlow } from './control-flow/control-flow';
 import { ForLoop } from './for-loop/for-loop';
+import { Switch } from './switch/switch';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,Interpolation,Login,Binding,PropertyBinding,Signals,Effect,DataTypes,CounterApp,SetGet,ControlFlow,ForLoop],
+  imports: [RouterOutlet,Interpolation,Login,Binding,PropertyBinding,Signals,Effect,DataTypes,CounterApp,SetGet,ControlFlow,ForLoop,Switch],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

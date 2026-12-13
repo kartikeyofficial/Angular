@@ -1,0 +1,23 @@
+<hr>
+<h1>Switch case</h1>
+<select name="" id="">
+  <option value="notStarted">Not Started</option>
+  <option value="notStarted">Not Started</option>
+  <option value="notStarted">Not Started</option>
+  <option value="notStarted">Not Started</option>
+</select>
+@switch (status()) {
+  @case ('notStarted') {
+    <span>No Update Yet</span>
+  }
+  @case ('loading') {
+    <span style="color: rgb(233, 181, 25);">Loading in progress</span>
+  }
+  @case ('success') {
+    <span style="color: greenyellow;">Success</span>
+  }
+  @default {
+    <span style="color: red;">Error</span>
+  }
+}
+
