@@ -4,7 +4,7 @@ import { Component, signal, WritableSignal } from '@angular/core';
   selector: 'app-data-type',
   imports: [],
   templateUrl: './data-type.html',
-  styleUrl: './data-type.css',
+  styleUrl: '../effect/effect.css',
 })
 export class DataTypes {
   data:WritableSignal<String| number|boolean> = signal("Kartikey");

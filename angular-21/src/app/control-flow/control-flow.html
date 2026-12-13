@@ -1,0 +1,20 @@
+<hr>
+<h1>Control Flow Statement</h1>
+<div>
+  @if (isLogin()) {
+    <h3>welcome User</h3>
+    <button (click)="handleLogin(false)">LogOut</button>
+  }
+  @else {
+    <h3>Please Login</h3>
+    <button (click)="handleLogin(true)">Login</button>
+  }
+</div>
+<hr>
+@if (show()) {
+  <button (click)="show.set(false)">Hide</button>
+}@else {
+<button (click)="show.set(true)">Show</button>
+}
+
+

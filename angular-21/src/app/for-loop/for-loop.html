@@ -1,0 +1,17 @@
+<hr>
+<h1>For Loop</h1>
+<div>
+  @for(user of users(); track user ){
+    <li>{{user}}</li>
+  }
+</div>
+<hr>
+<div>
+  @for (fruit of fruits(); track fruit.id) {
+    <ul>
+      <li>{{"Name: "+fruit.name+" ,Colour: "+fruit.colour}}</li>
+    </ul>
+  }
+ 
+</div>
+

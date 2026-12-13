@@ -9,10 +9,12 @@ import { Effect } from './effect/effect';
 import { DataTypes } from './data-type/data-type';
 import { CounterApp } from './counter-app/counter-app';
 import { SetGet } from './set-get/set-get';
+import { ControlFlow } from './control-flow/control-flow';
+import { ForLoop } from './for-loop/for-loop';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,Interpolation,Login,Binding,PropertyBinding,Signals,Effect,DataTypes,CounterApp,SetGet],
+  imports: [RouterOutlet,Interpolation,Login,Binding,PropertyBinding,Signals,Effect,DataTypes,CounterApp,SetGet,ControlFlow,ForLoop],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
