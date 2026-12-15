@@ -1,10 +1,11 @@
 <hr>
 <h1>Switch case</h1>
-<select name="" id="">
+<select (change)="handleSwitch($event)" name="" id="">
   <option value="notStarted">Not Started</option>
-  <option value="notStarted">Not Started</option>
-  <option value="notStarted">Not Started</option>
-  <option value="notStarted">Not Started</option>
+  <option value="loading">Loading</option>
+  <option value="success">success</option>
+  <option value="error">Error</option>
+  
 </select>
 @switch (status()) {
   @case ('notStarted') {

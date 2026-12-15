@@ -8,4 +8,8 @@ import { Component, signal } from '@angular/core';
 })
 export class Switch {
   status = signal('loading');
+  handleSwitch(event:Event){
+    const target = event.target as HTMLSelectElement
+    this.status.set(target.value)
+  }
 }

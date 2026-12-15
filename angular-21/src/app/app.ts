@@ -12,10 +12,11 @@ import { SetGet } from './set-get/set-get';
 import { ControlFlow } from './control-flow/control-flow';
 import { ForLoop } from './for-loop/for-loop';
 import { Switch } from './switch/switch';
+import { TwoWayDatabinding } from './two-way-databinding/two-way-databinding';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,Interpolation,Login,Binding,PropertyBinding,Signals,Effect,DataTypes,CounterApp,SetGet,ControlFlow,ForLoop,Switch],
+  imports: [RouterOutlet,Interpolation,Login,Binding,PropertyBinding,Signals,Effect,DataTypes,CounterApp,SetGet,ControlFlow,ForLoop,Switch,TwoWayDatabinding],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
